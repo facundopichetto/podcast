@@ -3845,7 +3845,82 @@
    "ts": "2026-11-01T21:49:48-03:00",
    "audio_borrado": "2026-11-14",
    "audio_mb": 11.0
+  },
+  {
+   "id": "ep-2026-12-27-levis-negro",
+   "fecha": "2026-12-27",
+   "titulo": "el color negro en Levi's: de 1903 al 510 y 511 rockero",
+   "temas": [
+    "personal",
+    "denim"
+   ],
+   "palabras": 5815,
+   "guion": "guion-levis-negro.txt",
+   "voces": {
+    "daniela": {
+     "archivo": "audio/ep-2026-12-27-levis-negro-daniela.mp3",
+     "duracion": 1838.9,
+     "capitulos": [
+      {
+       "t": 0.0,
+       "titulo": "de qué va esto y el mito de Elvis",
+       "duracion": 90.3,
+       "archivo": "audio/ep-2026-12-27-levis-negro-1-de-que-va-esto-y-el.daniela.mp3"
+      },
+      {
+       "t": 90.3,
+       "titulo": "1903: el primer denim negro de Levi's",
+       "duracion": 183.4,
+       "archivo": "audio/ep-2026-12-27-levis-negro-2-1903-el-primer-denim.daniela.mp3"
+      },
+      {
+       "t": 273.7,
+       "titulo": "cómo se teñía: trama blanca, sobreteñido y doble negro",
+       "duracion": 239.6,
+       "archivo": "audio/ep-2026-12-27-levis-negro-3-como-se-tenia-trama.daniela.mp3"
+      },
+      {
+       "t": 513.3,
+       "titulo": "la gran pregunta del selvedge: sí en 1903, no en los 80",
+       "duracion": 192.6,
+       "archivo": "audio/ep-2026-12-27-levis-negro-4-la-gran-pregunta-del.daniela.mp3"
+      },
+      {
+       "t": 705.9,
+       "titulo": "en qué modelos salió: del overol de trabajo a los clásicos modernos",
+       "duracion": 215.9,
+       "archivo": "audio/ep-2026-12-27-levis-negro-5-en-que-modelos-salio.daniela.mp3"
+      },
+      {
+       "t": 921.8,
+       "titulo": "quiénes lo hicieron icónico: de Elvis y Johnny Cash al punk y el metal",
+       "duracion": 228.9,
+       "archivo": "audio/ep-2026-12-27-levis-negro-6-quienes-lo-hicieron.daniela.mp3"
+      },
+      {
+       "t": 1150.7,
+       "titulo": "años 2000: Hedi Slimane, The Strokes y el nacimiento del slim y el skinny",
+       "duracion": 296.6,
+       "archivo": "audio/ep-2026-12-27-levis-negro-7-anos-2000-hedi-slimane.daniela.mp3"
+      },
+      {
+       "t": 1447.3,
+       "titulo": "Argentina: cómo el doble negro ajustado se volvió uniforme rockero",
+       "duracion": 269.5,
+       "archivo": "audio/ep-2026-12-27-levis-negro-8-argentina-como-el-doble.daniela.mp3"
+      },
+      {
+       "t": 1716.8,
+       "titulo": "cierre: el arco completo del negro en Levi's",
+       "duracion": 122.0,
+       "archivo": "audio/ep-2026-12-27-levis-negro-9-cierre-el-arco-completo.daniela.mp3"
+      }
+     ]
+    }
+   },
+   "duracion": 1838.9,
+   "ts": "2026-12-27T22:40:07-03:00"
   }
  ],
- "actualizado": "2026-11-09 00:39"
+ "actualizado": "2026-12-27 22:40"
 }
