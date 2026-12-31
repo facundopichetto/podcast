@@ -3920,7 +3920,81 @@
    },
    "duracion": 1838.9,
    "ts": "2026-12-27T22:40:07-03:00"
+  },
+  {
+   "id": "ep-2026-12-30-lifestyle-denim",
+   "fecha": "2026-12-30",
+   "titulo": "lifestyle de denim: tus 61 jeans, camperas, fades y horizonte a 30 años",
+   "temas": [
+    "personal"
+   ],
+   "palabras": 5806,
+   "guion": "guion-lifestyle-denim.txt",
+   "voces": {
+    "daniela": {
+     "archivo": "audio/ep-2026-12-30-lifestyle-denim-daniela.mp3",
+     "duracion": 1795.5,
+     "capitulos": [
+      {
+       "t": 0.0,
+       "titulo": "de qué va: el mapa real de tu colección hoy",
+       "duracion": 112.6,
+       "archivo": "audio/ep-2026-12-30-lifestyle-denim-1-de-que-va-el-mapa-real.daniela.mp3"
+      },
+      {
+       "t": 112.6,
+       "titulo": "fits con camperas: cómo cruzar tus nueve camperas con tus cortes",
+       "duracion": 260.4,
+       "archivo": "audio/ep-2026-12-30-lifestyle-denim-2-fits-con-camperas-como.daniela.mp3"
+      },
+      {
+       "t": 372.9,
+       "titulo": "cuándo usar qué: Fuzzer, salidas chetas y batalla sin miedo",
+       "duracion": 287.3,
+       "archivo": "audio/ep-2026-12-30-lifestyle-denim-3-cuando-usar-que-fuzzer.daniela.mp3"
+      },
+      {
+       "t": 660.2,
+       "titulo": "verano en Buenos Aires: qué probar cuando hace calor",
+       "duracion": 139.4,
+       "archivo": "audio/ep-2026-12-30-lifestyle-denim-4-verano-en-buenos-aires.daniela.mp3"
+      },
+      {
+       "t": 799.6,
+       "titulo": "proyectos de fade: cuáles elegir y qué esperar de cada tela",
+       "duracion": 186.9,
+       "archivo": "audio/ep-2026-12-30-lifestyle-denim-5-proyectos-de-fade.daniela.mp3"
+      },
+      {
+       "t": 986.5,
+       "titulo": "estirar o guardar: cómo manejar los 21 pares bajo 42,1 cm y tus backups",
+       "duracion": 228.4,
+       "archivo": "audio/ep-2026-12-30-lifestyle-denim-6-estirar-o-guardar-como.daniela.mp3"
+      },
+      {
+       "t": 1214.9,
+       "titulo": "lifestyle de denim: lavado, cuidado y cómo vivir con algodón puro",
+       "duracion": 127.8,
+       "archivo": "audio/ep-2026-12-30-lifestyle-denim-7-lifestyle-de-denim.daniela.mp3"
+      },
+      {
+       "t": 1342.7,
+       "titulo": "futuro a 5, 10 y 30 años: qué se rompe primero y si no comprás nunca más un jean",
+       "duracion": 366.3,
+       "archivo": "audio/ep-2026-12-30-lifestyle-denim-8-futuro-a-5-10-y-30-anos.daniela.mp3"
+      },
+      {
+       "t": 1709.0,
+       "titulo": "cierre: tu hoja de ruta práctica para arrancar hoy",
+       "duracion": 86.4,
+       "archivo": "audio/ep-2026-12-30-lifestyle-denim-9-cierre-tu-hoja-de-ruta.daniela.mp3"
+      }
+     ]
+    }
+   },
+   "duracion": 1795.5,
+   "ts": "2026-12-30T21:51:11-03:00"
   }
  ],
- "actualizado": "2026-12-27 22:40"
+ "actualizado": "2026-12-30 21:51"
 }
